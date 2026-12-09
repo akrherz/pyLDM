@@ -15,7 +15,7 @@ name = "pyldm"
 
 [tool.ruff]
 line-length = 79
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
@@ -28,3 +28,9 @@ select = [
 
 [tool.setuptools_scm]
 version_scheme = "post-release"
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
