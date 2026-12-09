@@ -9,6 +9,7 @@ keywords = ["meteorology"]
 license = {text = "Apache"}
 readme = "README.md"
 name = "pyldm"
+requires-python = ">=3.11"
 
 [project.urls]
 "homepage" = "https://github.com/akrherz/pyLDM"
