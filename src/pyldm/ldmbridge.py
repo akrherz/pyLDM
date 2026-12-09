@@ -1,11 +1,9 @@
 """A Twisted Python bridge for pqact exec'd processing"""
 
-# stdlib
 import hashlib
 from datetime import datetime, timedelta, timezone
 from io import BytesIO
 
-# twisted imports
 from twisted.internet import stdio
 from twisted.protocols import basic
 from twisted.python import log

@@ -24,7 +24,6 @@ Usage example::
     asyncio.run(main())
 """
 
-# stdlib
 import asyncio
 import logging
 import struct
@@ -714,7 +713,7 @@ class LDMClient:
         host, _, port_str = server.partition(":")
         self._host = host
         self._port = int(port_str) if port_str else LDM_PORT
-        self._feedtype = int(feedtype)
+        self._feedtype = int(feedtype)  # type: ignore
         self._pattern = pattern
         self._primary_mode = primary_mode
         self._reconnect_delay = reconnect_delay
