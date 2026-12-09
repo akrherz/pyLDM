@@ -9,13 +9,14 @@ keywords = ["meteorology"]
 license = {text = "Apache"}
 readme = "README.md"
 name = "pyldm"
+requires-python = ">=3.11"
 
 [project.urls]
 "homepage" = "https://github.com/akrherz/pyLDM"
 
 [tool.ruff]
 line-length = 79
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
@@ -28,3 +29,9 @@ select = [
 
 [tool.setuptools_scm]
 version_scheme = "post-release"
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
